@@ -1,4 +1,4 @@
-#tarditas
+#b4rkodd
 #enough reborn kodlarından yararlanılmıştır
 from colorama import Fore, Style
 from time import sleep
@@ -7,7 +7,7 @@ from sms import SendSms
 import threading
 
 
-print("tarditas")
+print("barkod")
 
 servisler_sms = []
 for attribute in dir(SendSms):
